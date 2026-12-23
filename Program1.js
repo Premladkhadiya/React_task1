@@ -1,6 +1,6 @@
 let students = [
     { name: "Rahul", marks: 80 },
-    { name: "Priya", marks: 35 },
+    { name: "Priyansh", marks: 35 },
     { name: "Amit", marks: 65 },
     { name: "Neha", marks: 25 },
     { name: "Raj", marks: 90 }
